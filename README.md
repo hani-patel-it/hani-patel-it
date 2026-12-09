@@ -1,44 +1,58 @@
+# Employee Management System (SQL)
 
-# Hi, I'm Hani Patel! 👋
+A beginner-friendly relational database project built with MySQL. It demonstrates how a small organization can store employee and department information and answer common business questions with SQL.
 
-### IT Management Professional | IT Support | Cybersecurity
+## Project overview
 
-I am an Information Technology Management graduate from Webster University. I have professional experience in software development at 4 IT Solutions, where I worked on Smart City project modules.
+This project creates a database with two related tables:
 
-I am interested in building my career in IT support, IT operations, cybersecurity, business analysis, and project management.
+- `departments`: department names and locations
+- `employees`: employee details, salary, hire date, and department assignment
 
-### 🎓 Education
-- MS in Information Technology Management – Webster University
-- Bachelor of Technology in Computer Engineering – Sankalchand Patel University
+The `employees.department_id` column links each employee to a department.
 
-### 💼 Professional Experience
-**4 IT Solutions | October 2020 – February 2024**
-- Started as a Trainee Developer.
-- Promoted to Junior Software Developer.
-- Promoted to Senior Software Developer.
-- Worked on different modules of the Smart City project.
-- Worked with C, C++, Python, SQL, and JavaScript.
+## What this project demonstrates
 
-### 🛠️ Skills
-- SQL
-- IT Management
-- Cybersecurity Fundamentals
-- Cloud Security
-- Project Management
-- Network Security
-- C, C++, Python, JavaScript
+- Creating a database and tables
+- Primary keys and foreign keys
+- Inserting sample records
+- Reading data with `SELECT`
+- Filtering with `WHERE`
+- Sorting with `ORDER BY`
+- Summarizing data with `COUNT`, `AVG`, `MIN`, and `MAX`
+- Grouping results with `GROUP BY`
+- Joining related tables with `JOIN`
+- Updating and deleting records safely
 
-### 📚 Certifications
-- CompTIA Cybersecurity Analyst (CySA+) – Cert Prep
-- Google Cloud Professional Cloud Security Engineer – Cert Prep
-- Career Essentials in Project Management – Microsoft and LinkedIn
-- Project Management Foundations
+## Files
 
-### 🌱 Currently Learning
-- SQL
-- IT Support
-- IT Operations
-- Business Analysis
+- `sql/employee_management.sql` — creates the database, tables, sample data, and example queries
+- `docs/sample-reports.md` — explains example business questions and expected query outputs
 
-### 🎯 Career Goal
-Looking for opportunities in entry-level IT and non-coding technology roles where I can use my technical knowledge and management skills while continuing to learn and grow.
+## How to run
+
+1. Install MySQL Server and open MySQL Workbench, or use another MySQL 8-compatible SQL client.
+2. Open `sql/employee_management.sql`.
+3. Execute the script from top to bottom.
+4. Review the example `SELECT` queries near the end of the script.
+
+The script creates a database named `employee_management`. It includes `CREATE DATABASE IF NOT EXISTS` and clears/recreates the two project tables when run, so do not run it against a database containing information you need to keep.
+
+## Example business questions
+
+1. Which employees work in the IT department?
+2. Which employees earn more than 50,000?
+3. What is the average salary in each department?
+4. How many employees are in each department?
+5. Which employees were hired after January 1, 2023?
+
+## Important note
+
+The employee names and records are fictional sample data created for learning. This is a practice portfolio project, not a system used by a real company.
+
+## Future improvements
+
+- Add attendance and leave tables
+- Add employee job titles and managers
+- Create views for commonly used reports
+- Practice stored procedures and indexes
