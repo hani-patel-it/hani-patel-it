@@ -1,58 +1,66 @@
 # Employee Management System (SQL)
 
-A beginner-friendly relational database project built with MySQL. It demonstrates how a small organization can store employee and department information and answer common business questions with SQL.
+A beginner-friendly relational database project built with MySQL. This project demonstrates how an organization can store employee and department information and answer common business questions using SQL.
 
-## Project overview
+## Project Overview
 
 This project creates a database with two related tables:
 
-- `departments`: department names and locations
-- `employees`: employee details, salary, hire date, and department assignment
+- **departments:** Stores department names and locations.
+- **employees:** Stores employee details, salaries, hire dates, and department assignments.
 
-The `employees.department_id` column links each employee to a department.
+The `employees.department_id` column connects each employee to a department.
 
-## What this project demonstrates
+## What This Project Demonstrates
 
-- Creating a database and tables
-- Primary keys and foreign keys
+- Creating databases and tables
+- Using primary keys and foreign keys
 - Inserting sample records
-- Reading data with `SELECT`
-- Filtering with `WHERE`
-- Sorting with `ORDER BY`
-- Summarizing data with `COUNT`, `AVG`, `MIN`, and `MAX`
-- Grouping results with `GROUP BY`
-- Joining related tables with `JOIN`
-- Updating and deleting records safely
+- Retrieving data with SELECT
+- Filtering data with WHERE
+- Sorting data with ORDER BY
+- Joining tables with JOIN
+- Grouping data with GROUP BY
+- Using COUNT(), AVG(), MIN(), and MAX()
+- Understanding basic UPDATE and DELETE commands
 
-## Files
+## Project Files
 
-- `sql/employee_management.sql` — creates the database, tables, sample data, and example queries
-- `docs/sample-reports.md` — explains example business questions and expected query outputs
+- `employee_management.sql` — Creates the database, tables, sample records, and SQL queries.
+- `sample-reports.md` — Explains business questions and the SQL concepts used to answer them.
 
-## How to run
+## Tools Used
 
-1. Install MySQL Server and open MySQL Workbench, or use another MySQL 8-compatible SQL client.
-2. Open `sql/employee_management.sql`.
-3. Execute the script from top to bottom.
-4. Review the example `SELECT` queries near the end of the script.
+- MySQL 8+
+- MySQL Workbench
+- SQL
+- GitHub
 
-The script creates a database named `employee_management`. It includes `CREATE DATABASE IF NOT EXISTS` and clears/recreates the two project tables when run, so do not run it against a database containing information you need to keep.
+## How to Run This Project
 
-## Example business questions
+1. Install MySQL Server and open MySQL Workbench.
+2. Open the `employee_management.sql` file.
+3. Review the SQL script.
+4. Execute the script from top to bottom in a suitable test environment.
+5. Review the example queries and their results.
 
-1. Which employees work in the IT department?
-2. Which employees earn more than 50,000?
-3. What is the average salary in each department?
-4. How many employees are in each department?
-5. Which employees were hired after January 1, 2023?
+**Important:** The script drops and recreates the project tables. Do not run it in a database containing information you want to keep.
 
-## Important note
+## Example Business Questions
 
-The employee names and records are fictional sample data created for learning. This is a practice portfolio project, not a system used by a real company.
+- Which employees work in the IT department?
+- Which employees earn more than 50,000?
+- What is the average salary in each department?
+- How many employees work in each department?
+- Which employees were hired after January 1, 2023?
 
-## Future improvements
+## Sample Data
 
-- Add attendance and leave tables
-- Add employee job titles and managers
-- Create views for commonly used reports
-- Practice stored procedures and indexes
+All employee names and records in this project are fictional and are used for learning purposes only.
+
+## Future Improvements
+
+- Add employee attendance records.
+- Add employee job titles and manager information.
+- Create SQL views for regular reports.
+- Learn stored procedures and indexes.
