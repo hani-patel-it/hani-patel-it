@@ -1,7 +1,6 @@
 # Sample Reports and Business Questions
 
-Run the matching query in `sql/employee_management.sql` to answer each question.
-
+Run the matching query in employee_management.sql to answer each question.
 ## 1. Which employees work in IT?
 
 Use an `INNER JOIN` between `employees` and `departments`, then filter the department name to `IT`.
