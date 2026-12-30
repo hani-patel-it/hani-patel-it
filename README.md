@@ -64,3 +64,16 @@ All employee names and records in this project are fictional and are used for le
 - Add employee job titles and manager information.
 - Create SQL views for regular reports.
 - Learn stored procedures and indexes.
+- ## Project Screenshot
+
+The following screenshot shows the Employee Management System running successfully in MySQL Workbench.
+
+![Employee Query Results](Screenshot%202026-12-29%20131127.png)
+
+## Project Status
+
+- Database successfully created.
+- Employee and department tables created.
+- Sample employee records inserted.
+- SQL queries executed successfully.
+- Project tested using MySQL Workbench.
